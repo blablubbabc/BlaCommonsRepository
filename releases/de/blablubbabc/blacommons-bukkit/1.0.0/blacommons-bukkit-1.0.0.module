@@ -1,0 +1,78 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.blablubbabc",
+    "module": "blacommons-bukkit",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-bukkit-1.0.0.jar",
+          "url": "blacommons-bukkit-1.0.0.jar",
+          "size": 177731,
+          "sha512": "e3b960c4a534641ea58c568fdccb264bee1d9c951764334dff13c469ca553dac4040015876e78160c1f3d7a9eb42d511793d6134a98fcee68e486671bcbdc783",
+          "sha256": "39bb5b73962b08c21a833e1fd421a9cdd8a2e2850ee65ab5123f90642f8514ab",
+          "sha1": "1f6199db35e11768a0e2c388207a4f067d595757",
+          "md5": "9e9b90fc5602421d425b39446a626cf4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-bukkit-1.0.0.jar",
+          "url": "blacommons-bukkit-1.0.0.jar",
+          "size": 177731,
+          "sha512": "e3b960c4a534641ea58c568fdccb264bee1d9c951764334dff13c469ca553dac4040015876e78160c1f3d7a9eb42d511793d6134a98fcee68e486671bcbdc783",
+          "sha256": "39bb5b73962b08c21a833e1fd421a9cdd8a2e2850ee65ab5123f90642f8514ab",
+          "sha1": "1f6199db35e11768a0e2c388207a4f067d595757",
+          "md5": "9e9b90fc5602421d425b39446a626cf4"
+        }
+      ]
+    }
+  ]
+}

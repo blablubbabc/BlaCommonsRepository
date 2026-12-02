@@ -1,0 +1,92 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.blablubbabc",
+    "module": "blacommons-text",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-bukkit",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-text-1.0.0.jar",
+          "url": "blacommons-text-1.0.0.jar",
+          "size": 56018,
+          "sha512": "70959ed9182b19f46b87488324e47ed49866c25bee09db778581ebbb69c7eb57e4f88f65579bd586a8fd44a95567694e587a73b4fd73169ef73200c5d9051c29",
+          "sha256": "36b7055a4fe265a4616a697378f10b0900be98797239d9933b3aa9c9c8a8ee5c",
+          "sha1": "390ef4a7aea2af29e606b9e311957d1c28f135e2",
+          "md5": "6cecac8e495933c910e13d7df9776d1d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-bukkit",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-text-1.0.0.jar",
+          "url": "blacommons-text-1.0.0.jar",
+          "size": 56018,
+          "sha512": "70959ed9182b19f46b87488324e47ed49866c25bee09db778581ebbb69c7eb57e4f88f65579bd586a8fd44a95567694e587a73b4fd73169ef73200c5d9051c29",
+          "sha256": "36b7055a4fe265a4616a697378f10b0900be98797239d9933b3aa9c9c8a8ee5c",
+          "sha1": "390ef4a7aea2af29e606b9e311957d1c28f135e2",
+          "md5": "6cecac8e495933c910e13d7df9776d1d"
+        }
+      ]
+    }
+  ]
+}
