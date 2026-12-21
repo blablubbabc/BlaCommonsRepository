@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.blablubbabc",
+    "module": "blacommons-external-annotations",
+    "version": "2.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.eclipse.jdt",
+          "module": "org.eclipse.jdt.annotation",
+          "version": {
+            "requires": "2.4.100"
+          }
+        },
+        {
+          "group": "com.vegardit.no-npe",
+          "module": "no-npe-eea-java-21",
+          "version": {
+            "requires": "1.3.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-external-annotations-2.0.0.jar",
+          "url": "blacommons-external-annotations-2.0.0.jar",
+          "size": 51795,
+          "sha512": "ca012a0603af685a6d3b33c7e43601cfa156e2c8e36b7630c5e07b66782c5ba0f58daa73ca5abe1db2ee2752dd3c55b90e55496ff9a74732b66394c66d82e3a6",
+          "sha256": "2e261846a01b247eca35ecb82ed274ea14306c45c284be154c48703ed934d3e2",
+          "sha1": "cbd746d8eb271d5036de8cdb5a66056325c737be",
+          "md5": "91969392558a665893e4b56900e2621d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "blacommons-external-annotations-2.0.0.jar",
+          "url": "blacommons-external-annotations-2.0.0.jar",
+          "size": 51795,
+          "sha512": "ca012a0603af685a6d3b33c7e43601cfa156e2c8e36b7630c5e07b66782c5ba0f58daa73ca5abe1db2ee2752dd3c55b90e55496ff9a74732b66394c66d82e3a6",
+          "sha256": "2e261846a01b247eca35ecb82ed274ea14306c45c284be154c48703ed934d3e2",
+          "sha1": "cbd746d8eb271d5036de8cdb5a66056325c737be",
+          "md5": "91969392558a665893e4b56900e2621d"
+        }
+      ]
+    }
+  ]
+}

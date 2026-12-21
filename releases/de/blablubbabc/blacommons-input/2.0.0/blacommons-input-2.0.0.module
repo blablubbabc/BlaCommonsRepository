@@ -1,0 +1,92 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.blablubbabc",
+    "module": "blacommons-input",
+    "version": "2.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-bukkit",
+          "version": {
+            "requires": "2.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-input-2.0.0.jar",
+          "url": "blacommons-input-2.0.0.jar",
+          "size": 27357,
+          "sha512": "4d8c69c422ca4347f53e48205057a7ef7ee0c4c64590880c77e8706cae0e9feb34062a91241cb1fca56b6922ca1c43585f8ce0ec95457900e1a94883decab8c5",
+          "sha256": "f655cdc4d49ed9d8ef54a238becd30216d09d6537723a32642d9e889108ac8ef",
+          "sha1": "8e5c1a75f8a80df934564eae4e59269fe240665e",
+          "md5": "90f13ec2b28396e974d65737d76db3ff"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-bukkit",
+          "version": {
+            "requires": "2.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-input-2.0.0.jar",
+          "url": "blacommons-input-2.0.0.jar",
+          "size": 27357,
+          "sha512": "4d8c69c422ca4347f53e48205057a7ef7ee0c4c64590880c77e8706cae0e9feb34062a91241cb1fca56b6922ca1c43585f8ce0ec95457900e1a94883decab8c5",
+          "sha256": "f655cdc4d49ed9d8ef54a238becd30216d09d6537723a32642d9e889108ac8ef",
+          "sha1": "8e5c1a75f8a80df934564eae4e59269fe240665e",
+          "md5": "90f13ec2b28396e974d65737d76db3ff"
+        }
+      ]
+    }
+  ]
+}

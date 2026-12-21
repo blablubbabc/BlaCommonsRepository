@@ -1,0 +1,120 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.blablubbabc",
+    "module": "blacommons-config",
+    "version": "2.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-data",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-bukkit",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-text",
+          "version": {
+            "requires": "2.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-config-2.0.0.jar",
+          "url": "blacommons-config-2.0.0.jar",
+          "size": 90524,
+          "sha512": "fe97cbe15b1bdda47cd39d5b918d0b359b8ddcf93ab9d530c10ffc3d4f903f27b935ad6e231d38df388a5c75fb512df6e0ef99b493b7bf7cb3f4c1edb7f0c7a7",
+          "sha256": "48b3e2668eb6106acc6a2244888bdc38bcb1897fbee7671d8b194ec397dd0fc0",
+          "sha1": "e597c66526fcb26874c87a8bd97c791c5196a896",
+          "md5": "27fcc976b8ccfe69012b4ebfcb1a2bba"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-data",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-bukkit",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-text",
+          "version": {
+            "requires": "2.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-config-2.0.0.jar",
+          "url": "blacommons-config-2.0.0.jar",
+          "size": 90524,
+          "sha512": "fe97cbe15b1bdda47cd39d5b918d0b359b8ddcf93ab9d530c10ffc3d4f903f27b935ad6e231d38df388a5c75fb512df6e0ef99b493b7bf7cb3f4c1edb7f0c7a7",
+          "sha256": "48b3e2668eb6106acc6a2244888bdc38bcb1897fbee7671d8b194ec397dd0fc0",
+          "sha1": "e597c66526fcb26874c87a8bd97c791c5196a896",
+          "md5": "27fcc976b8ccfe69012b4ebfcb1a2bba"
+        }
+      ]
+    }
+  ]
+}

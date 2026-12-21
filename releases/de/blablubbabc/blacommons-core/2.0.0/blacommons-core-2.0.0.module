@@ -1,0 +1,69 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.blablubbabc",
+    "module": "blacommons-core",
+    "version": "2.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-external-annotations",
+          "version": {
+            "requires": "2.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-core-2.0.0.jar",
+          "url": "blacommons-core-2.0.0.jar",
+          "size": 133474,
+          "sha512": "ed2ed59d793d27f0b91415c3becf7d85d8ff617d1b4043ad0c01c81fc36e15befe57c53282b68af9bb17ab27db26bec1d239ea6efeb9e820b7c3c061425c442f",
+          "sha256": "1d3fe7150f7bebc2a2947e6f7e919ce7b609ea587c3592dae931ee577616dff2",
+          "sha1": "c141957a05f24c0141e9dd8ed806c898e7dc78f1",
+          "md5": "40258b3be5e8b32ba7e5443bdfd373ec"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "blacommons-core-2.0.0.jar",
+          "url": "blacommons-core-2.0.0.jar",
+          "size": 133474,
+          "sha512": "ed2ed59d793d27f0b91415c3becf7d85d8ff617d1b4043ad0c01c81fc36e15befe57c53282b68af9bb17ab27db26bec1d239ea6efeb9e820b7c3c061425c442f",
+          "sha256": "1d3fe7150f7bebc2a2947e6f7e919ce7b609ea587c3592dae931ee577616dff2",
+          "sha1": "c141957a05f24c0141e9dd8ed806c898e7dc78f1",
+          "md5": "40258b3be5e8b32ba7e5443bdfd373ec"
+        }
+      ]
+    }
+  ]
+}
