@@ -1,0 +1,106 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.blablubbabc",
+    "module": "blacommons-commands",
+    "version": "2.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-bukkit",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-text",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-commands-2.1.0.jar",
+          "url": "blacommons-commands-2.1.0.jar",
+          "size": 177293,
+          "sha512": "1a536b922573ca5511d6d7da93724f7e8ad78b1914d4ebe005a037c89653e0cfef6de7a15243027dcd14e299d6c093cc26f2f85780beebe8d15495c657909993",
+          "sha256": "05adbb38fa293b29c6e017ba607d3e19c5e0836e25623099e45f8cc5b0d2f24e",
+          "sha1": "ca23e9e48eb1c283218713e9374dffc871ede106",
+          "md5": "2cf5f2364dd8f719de9591de0507098e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-bukkit",
+          "version": {
+            "requires": "2.1.0"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-text",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-commands-2.1.0.jar",
+          "url": "blacommons-commands-2.1.0.jar",
+          "size": 177293,
+          "sha512": "1a536b922573ca5511d6d7da93724f7e8ad78b1914d4ebe005a037c89653e0cfef6de7a15243027dcd14e299d6c093cc26f2f85780beebe8d15495c657909993",
+          "sha256": "05adbb38fa293b29c6e017ba607d3e19c5e0836e25623099e45f8cc5b0d2f24e",
+          "sha1": "ca23e9e48eb1c283218713e9374dffc871ede106",
+          "md5": "2cf5f2364dd8f719de9591de0507098e"
+        }
+      ]
+    }
+  ]
+}
