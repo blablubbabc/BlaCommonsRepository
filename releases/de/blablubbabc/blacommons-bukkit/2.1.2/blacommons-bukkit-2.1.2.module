@@ -1,0 +1,85 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "de.blablubbabc",
+    "module": "blacommons-bukkit",
+    "version": "2.1.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "2.1.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-bukkit-2.1.2.jar",
+          "url": "blacommons-bukkit-2.1.2.jar",
+          "size": 194856,
+          "sha512": "6379ed8a23177ac25581a82b76bda468d55c7fdb3d7bc0983a2d315e8e1d3370cc52b6757c071423c3259651da1aee0005ac3183b6f040bda5ee24e65a8d5a6c",
+          "sha256": "3d1e93f5cf4659d7832ef2fc53fff8b2b1be67404cda70954d0160ec6d07fdcc",
+          "sha1": "adcf8101622309d159a56cb8bde883645e989ed6",
+          "md5": "e2b09f72d38df27f1227802204f78daf"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-paper",
+          "version": {
+            "requires": "2.1.2"
+          }
+        },
+        {
+          "group": "de.blablubbabc",
+          "module": "blacommons-core",
+          "version": {
+            "requires": "2.1.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "blacommons-bukkit-2.1.2.jar",
+          "url": "blacommons-bukkit-2.1.2.jar",
+          "size": 194856,
+          "sha512": "6379ed8a23177ac25581a82b76bda468d55c7fdb3d7bc0983a2d315e8e1d3370cc52b6757c071423c3259651da1aee0005ac3183b6f040bda5ee24e65a8d5a6c",
+          "sha256": "3d1e93f5cf4659d7832ef2fc53fff8b2b1be67404cda70954d0160ec6d07fdcc",
+          "sha1": "adcf8101622309d159a56cb8bde883645e989ed6",
+          "md5": "e2b09f72d38df27f1227802204f78daf"
+        }
+      ]
+    }
+  ]
+}
